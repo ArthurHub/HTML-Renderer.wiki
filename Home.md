@@ -1,5 +1,11 @@
 This project allows you can have the rich format power of HTML on you desktop applications without **WebBrowser** control or **MSHTML**.
 
-The library is **100% managed code** without any external libraries dependencies, the only requirement is .NET **2.0 or higher**.
-
-![HtmlRenderer](http://download-codeplex.sec.s-msft.com/Download?ProjectName=HtmlRenderer&DownloadId=636137)
+## Table of contents
+* [Quick start](./Quick-start)
+* [Installation](./Installation)
+* [Demo application](./Demo-application)
+* [Image generation](./Image-generation)
+* [PDF generation](./PDF-generation)
+* [Rendering SVG images](./Rendering-SVG-images)
+* [HTML and CSS support](./HTML-and-CSS-support)
+* [FAQ](./FAQ)
